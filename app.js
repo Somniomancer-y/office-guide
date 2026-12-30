@@ -115,7 +115,13 @@ cards.onclick=e=>{
 };
 function show(){
  $('#notice').textContent='';$('#toast').textContent='';
+ // Start on the static title. Tab still reveals focus on the first action.
+ const title=panel.querySelector('#title');
+ title.tabIndex=-1;
+ title.setAttribute('autofocus','');
+ title.style.outline='none';
  if(!dlg.open)dlg.showModal();
+ if(document.activeElement!==title)title.focus({preventScroll:true});
  dlg.scrollTop=0;
 }
 const labels={5:'周边道路与落客区',6:'LG1 · 地铁连通口',7:'LG2 · 换乘商场客梯',8:'4 楼 · 换扶梯到 3 楼',9:'3 楼 · B 座连接口',10:'一楼 · 地面入口',11:'LG1 · 非机动车库',12:'B1 · C 区电梯厅',13:'B1 · 行车路线',18:'3 楼 · 智能外卖柜'};
