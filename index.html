@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#00196e">
+<title>测试版·办公室使用手册</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="building.js"></script>
+<script defer src="illustrations.js"></script>
+<script defer src="furniture.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<button class="logo" id="home" aria-label="办公指南首页">
+<svg viewBox="0 0 44 40" width="41" height="38" aria-hidden="true"><path fill="#00196e" d="M1 6 20 12V38L1 32ZM23 12 42 6V32L23 38Z"/><path fill="#64aadc" d="M23 6 37 1V5L23 10Z"/><path fill="#a0b9e1" d="M6 1 20 6V10L6 5Z"/><path fill="white" d="M7 14 16 17V19L7 16ZM7 20 16 23V25L7 22Z"/></svg>办公指南</button>
+<nav><button id="all" class="nav on"><i data-i="book"></i>员工手册</button><button class="nav" id="saved"><i data-i="mark"></i>我的收藏</button><button id="help" aria-label="使用帮助"><i data-i="help"></i><span>使用帮助</span></button></nav>
+</div></header>
+<main>
+<section class="hero">
+<img class="skyline" src="skyline.png" alt="" width="1902" height="827" fetchpriority="high">
+<div class="wrap banner"><div class="intro">
+<h1>测试版·办公室使用手册</h1>
+<p><i data-i="pin"></i><span><span class="city">上海市徐汇区</span>虹桥路 233 号</span><span>徐家汇中心三期 B 座</span></p>
+<form role="search"><i data-i="search"></i><input type="search" aria-label="搜索路线、服务或设备" id="q" autocomplete="off" placeholder="搜索路线、服务或设备"><button type="button" id="clear" aria-label="清除搜索" hidden><i data-i="close"></i></button><button class="primary">搜索</button></form>
+<div class="hot"><span>常用搜索</span><button>地铁路线</button><button>外卖柜</button><button>升降桌</button><button>办公椅</button></div>
+</div></div></section>
+<section class="wrap catalog" aria-label="员工手册">
+<div class="toolbar"><div id="filters"></div><div class="views"><button id="grid" title="网格视图" aria-label="网格视图" aria-pressed="true"><i data-i="grid"></i></button><button id="list" title="列表视图" aria-label="列表视图" aria-pressed="false"><i data-i="list"></i></button></div></div>
+<div id="subfilters" hidden></div><div id="info" aria-live="polite"></div>
+<div id="cards"></div>
+</section></main>
+<footer>楼宇信息摘自《THREE itc TB 实用手册》和《徐家汇中心三期 B 座办公楼租户手册》，如有调整请以最新通告为准。</footer>
+<dialog aria-labelledby="title"><div class="inside" id="panel"></div><button id="close" aria-label="关闭"><i data-i="close"></i></button><div id="notice" role="status"></div></dialog>
+<dialog id="mapview" aria-labelledby="maplabel"><div class="maphead"><strong id="maplabel"></strong><button id="zoom">放大</button><button id="closemap" aria-label="关闭路线图"><i data-i="close"></i></button></div><div class="pan"><img alt=""></div><div class="mapfoot"><button id="prev">上一张</button><span id="count"></span><button id="next">下一张</button></div></dialog>
+<dialog id="preview" aria-labelledby="media-title"><div class="maphead"><strong id="media-title"></strong><button id="dismissMedia" aria-label="关闭演示"><i data-i="close"></i></button></div><div id="visual"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
